@@ -1,7 +1,7 @@
 {
  "builder": "tools/build_index.py v2.0",
  "site": "zhushi",
- "generated": "2026-12-02T10:47:33+08:00",
+ "generated": "2026-12-02T11:11:58+08:00",
  "packages": {
   "shanghan": {
    "name": "伤寒论",
@@ -10,11 +10,11 @@
    "版本数": 10,
    "review": 97,
    "异文条": 398,
-   "sha256": "2f5b2840ae7ad566c55ee173779ee75d12d5b0835535db8c485fc54d4ec17b6d",
+   "sha256": "287659b2d6cfebf99ba58dff7ee1c175f8c50a40ffc2cdda5a1c897718ebb5a6",
    "data": "data/shanghan.json",
-   "data_sha256": "cea9938868ead7daa40043c22224e7a9a9dc99a4c8d6d01e854ec4b9f69e5abb",
-   "data_bytes": 14589256,
-   "注本": 32
+   "data_sha256": "935c845455f506470fda8629cc48afad1691381551d819670c1e7f9ae4d28f9f",
+   "data_bytes": 14954697,
+   "注本": 33
   },
   "jingui": {
    "name": "金匮要略",
@@ -36,8 +36,8 @@
     "jingui"
    ],
    "data": "data/zones.json",
-   "data_sha256": "adaa9d2747eff84c2740b3a19dd7cfb7df4f89ea4530065463f012eb555480c9",
-   "data_bytes": 20650933
+   "data_sha256": "5373dba786b705824998534335b7c04e02386ee2f47259cc3f3f1a082a2aa018",
+   "data_bytes": 21016374
   }
  },
  "index": {
@@ -48,10 +48,10 @@
  },
  "l2": {
   "source": "50_data/51_notes/*/{manifest,notes}.json",
-  "sha256": "1122464cec55931e61bea8e97bfba77701f241d44ba27d06cbdf26e5372c8841",
-  "注本数": 43,
-  "注文条": 15859,
-  "笔记篇": 192,
+  "sha256": "6341c55e87afbff450d4d9946875df9a690b26642f2f0cdb3357aad8994d2f0d",
+  "注本数": 44,
+  "注文条": 15934,
+  "笔记篇": 228,
   "覆盖条": {
    "shanghan": 398,
    "jingui": 463
