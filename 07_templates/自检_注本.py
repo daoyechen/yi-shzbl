@@ -16,7 +16,11 @@ SIDE_N = {"sh": 398, "jg": 465}
 REQUIRED_MANIFEST = ("id", "name", "targets", "base", "source", "source_page",
                      "layer", "status", "条数", "覆盖", "text_source", "proof_level",
                      "files")
-PLACEHOLDER = re.compile(r"待核|未决|存疑|TODO|XXX|？？|\?\?|【\s*】")
+# 占位只认「括号形式」或「独立成行」，避免把原文里的「只应存疑，不可曲解」误判
+PLACEHOLDER = re.compile(
+    r"[（(【\[]\s*(?:待核|未决|存疑|TODO|XXX)\s*[）)】\]]"
+    r"|(?:^|\n)\s*(?:待核|未决|存疑)\s*(?=\n|$)"
+    r"|TODO|XXX|？？|\?\?|【\s*】")
 TAG_RESIDUE = re.compile(r"[<>]|属性：|<篇名>|<目录>")
 
 
