@@ -1,7 +1,7 @@
 {
  "builder": "tools/build_index.py v2.0",
  "site": "zhushi",
- "generated": "2026-12-02T11:11:58+08:00",
+ "generated": "2026-12-02T15:29:14+08:00",
  "packages": {
   "shanghan": {
    "name": "伤寒论",
@@ -10,11 +10,11 @@
    "版本数": 10,
    "review": 97,
    "异文条": 398,
-   "sha256": "287659b2d6cfebf99ba58dff7ee1c175f8c50a40ffc2cdda5a1c897718ebb5a6",
+   "sha256": "0d9b7e7585897bc3bb99c0f32adaa49813788e67498bbab2cce8f5502778fb0a",
    "data": "data/shanghan.json",
-   "data_sha256": "935c845455f506470fda8629cc48afad1691381551d819670c1e7f9ae4d28f9f",
-   "data_bytes": 14954697,
-   "注本": 33
+   "data_sha256": "202077686db65519f749d1f045435f34fd5311ac798ef399c2f529d5f4fb7eae",
+   "data_bytes": 16460023,
+   "注本": 34
   },
   "jingui": {
    "name": "金匮要略",
@@ -23,11 +23,11 @@
    "版本数": 4,
    "review": 6,
    "异文条": 394,
-   "sha256": "cc9eb60927ee191d2f98cea4a71d1546348dec348802dcec163b2acb5d133096",
+   "sha256": "30ad1a795d3f4541ecc0ec7ebe8cc519b30726e5693a83bdf8b58e0bc01daaaa",
    "data": "data/jingui.json",
-   "data_sha256": "f0677fb655421eb7c3aed9ba865af0e064c2899372a461ffb5dc9be00c6aa49f",
-   "data_bytes": 6061309,
-   "注本": 11
+   "data_sha256": "52d6b558b503833c6b48276745fd2413fd150ce508ab7ffb63fae8fd6dd2cc9c",
+   "data_bytes": 6734668,
+   "注本": 12
   },
   "heji": {
    "name": "伤寒杂病论",
@@ -36,8 +36,8 @@
     "jingui"
    ],
    "data": "data/zones.json",
-   "data_sha256": "5373dba786b705824998534335b7c04e02386ee2f47259cc3f3f1a082a2aa018",
-   "data_bytes": 21016374
+   "data_sha256": "fdafd4523a9d22f5400cb4135b91ea9306fea0b5ce54a8a207d3b216dd974b16",
+   "data_bytes": 23195059
   }
  },
  "index": {
@@ -48,10 +48,10 @@
  },
  "l2": {
   "source": "50_data/51_notes/*/{manifest,notes}.json",
-  "sha256": "6341c55e87afbff450d4d9946875df9a690b26642f2f0cdb3357aad8994d2f0d",
-  "注本数": 44,
-  "注文条": 15934,
-  "笔记篇": 228,
+  "sha256": "00f78cf7a7a23093c8dc45186610b912c8e12e1c7bf3e57fc9099bca07eec513",
+  "注本数": 46,
+  "注文条": 16717,
+  "笔记篇": 230,
   "覆盖条": {
    "shanghan": 398,
    "jingui": 463
