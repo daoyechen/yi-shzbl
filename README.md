@@ -142,9 +142,9 @@ JG 各版：俞桥 276、人卫 241、邓珍 236、医统 232。
 
 ## 贡献者
 
-| 鸡蛋 | Maggie庄131419 | 心悦神怡 | 辉昊自然 | 大金子 |
-| :---: | :---: | :---: | :---: | :---: |
-| ![鸡蛋](assets/jidan.png) | ![Maggie庄131419](assets/maggie-zhuang.png) | ![心悦神怡](assets/xinyue-shenyi.png) | ![辉昊自然](assets/huihao-ziran.jpg) | ![大金子](assets/dajinzi.jpg) |
+| 鸡蛋 | Maggie庄131419 | 心悦神怡 | 辉昊自然 | 大金子 | 诚信通讯(安静) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| ![鸡蛋](assets/jidan.png) | ![Maggie庄131419](assets/maggie-zhuang.png) | ![心悦神怡](assets/xinyue-shenyi.png) | ![辉昊自然](assets/huihao-ziran.jpg) | ![大金子](assets/dajinzi.jpg) | ![诚信通讯(安静)](assets/chengxin-tongxun.jpg) |
 
 ---
 
